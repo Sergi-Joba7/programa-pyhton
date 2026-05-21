@@ -13,3 +13,7 @@ for i in range(filas):
             valor = int(valor)
         fila.append(valor)
     matriz.append(fila)
+
+print("La matriz es:")
+for fila in matriz:
+    print(fila)
