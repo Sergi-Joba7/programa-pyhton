@@ -23,3 +23,9 @@ for i, fila in enumerate(matriz):
     for n in fila:
         if isinstance(n, int):
             suma += n
+
+    print(f"El empleado {fila[0]} tiene un total de {suma} horas semanales")
+    if suma > 40:
+        print("Y tiene sobretiempo")
+    else:
+        print("Tiene un horario estandar")
