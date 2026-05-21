@@ -17,3 +17,9 @@ for i in range(filas):
 print("La matriz es:")
 for fila in matriz:
     print(fila)
+
+for i, fila in enumerate(matriz):
+    suma = 0
+    for n in fila:
+        if isinstance(n, int):
+            suma += n
