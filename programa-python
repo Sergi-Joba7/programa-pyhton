@@ -1,0 +1,15 @@
+#S. Jobany Alape Yate
+#213022B_2201
+#Ingeniería sistemas
+filas = int(input("Ingrese el número de filas: "))
+columnas = int(input("Ingrese el número de columnas: "))
+matriz = []
+
+for i in range(filas):
+    fila = []
+    for j in range(columnas):
+        valor = input("Ingrese el valor: ")
+        if valor.lstrip("-").isdigit():
+            valor = int(valor)
+        fila.append(valor)
+    matriz.append(fila)
